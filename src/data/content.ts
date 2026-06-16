@@ -175,25 +175,23 @@ export const ABOUT = {
 
 export const TICKER = {
   he: [
+    "ייצוג קרן ההון סיכון Entrée Capital בעסקאות השקעה רבות בחברות הייטק בישראל ובארה״ב",
     "ייצוג גב' מרים נפך מוזס במכירת כלל אחזקותיה בידיעות אחרונות לנוני מוזס",
-    "ייצוג אלטשולר שחם בעסקת רכישת מניות בלידר שוקי הון מבעלת השליטה בחברה",
+    "ייצוג אלטשולר שחם בעסקת רכישת מניות חברת לידר שוקי הון מבעלת השליטה בחברה",
     "ייצוג אלטשולר שחם פיננסים ברכישת חברת קרדיטים למתן אשראי לעסקים",
     "ייצוג חברת פלסטניר בע״מ במכירת פעילותה העסקית לחברת פלטופיל הזורע בע״מ, חברה ציבורית",
-    "ייצוג חברת Care שירותי רפואה במכירת חלק ממניותיה לחברת ההשקעות של מזרחי טפחות",
-    "ייצוג קרן ההון סיכון Entrée Capital בעסקאות השקעה רבות בחברות הייטק בישראל ובארה״ב",
+    "ייצוג חברת Care שירותי רפואה במכירת חלק ממניותיה לחברת ההשקעות של בנק מזרחי טפחות",
     "ייצוג אלטשולר שחם בהקמת iFunds Capital, פלטפורמה להשקעות אלטרנטיביות למשקיעים כשירים",
-    "ייצוג שוטף של חברת הפרסום גיתם BBDO וחברות הקבוצה במגוון עסקאות בישראל ובחו״ל",
     "ייצוג שגרירויות אירופאיות, לרבות האיחוד האירופי, במגוון נושאים הקשורים לפעילותן בישראל",
   ],
   en: [
+    "Representation of Entrée Capital in numerous investment transactions in high-tech companies in Israel and the United States",
     "Representation of Ms. Miriam Nofech-Mozes in the sale of all of her holdings in Yedioth Ahronoth to Noni Mozes",
-    "Representation of Altshuler Shaham in the acquisition of shares in Leader Capital Markets from the company’s controlling shareholder",
+    "Representation of Altshuler Shaham in the acquisition of shares of Leader Capital Markets from the company’s controlling shareholder",
     "Representation of Altshuler Shaham Finance in the acquisition of Credits, a business credit company",
     "Representation of Plastnir Ltd. in the sale of its business operations to Platofil Hazorea Ltd., a public company",
     "Representation of Care Medical Services in the sale of part of its shares to Mizrahi Tefahot’s investment arm",
-    "Representation of Entrée Capital in numerous investment transactions in high-tech companies in Israel and the United States",
     "Representation of Altshuler Shaham in the establishment of iFunds Capital, an alternative investments platform for qualified investors",
-    "Ongoing representation of Gitam BBDO and its group companies in a wide range of transactions in Israel and abroad",
     "Representation of European embassies, including the European Union, in various matters relating to their activities in Israel",
   ],
 } as const;
