@@ -72,9 +72,9 @@ export default function Header({ lang }: { lang: Lang }) {
     : "absolute left-0 md:left-[-18px]";
 
   const brandTypographyClass =
-    lang === "he"
-      ? "text-[31px] font-normal tracking-[0.01em]"
-      : "text-[35px] font-normal tracking-[0.04em]";
+  lang === "he"
+    ? "text-[26px] sm:text-[31px] font-normal tracking-[0.01em]"
+    : "text-[28px] sm:text-[35px] font-normal tracking-[0.04em]";
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-navy/90 backdrop-blur-md">
