@@ -28,9 +28,9 @@ export const TEAM_MEMBERS: TeamMember[] = [
       "בין השנים 1999–2003 עבד אורן בפירמת Sullivan & Cromwell בניו יורק, המדורגת כאחת משלוש פירמות עורכי הדין היוקרתיות ביותר בארה״ב, שם היה מעורב בליווי עסקאות מיזוגים ורכישות בשווי מיליארדי דולרים.",
     ],
     bioEn: [
-      "Adv. Oren Shenkar advises leading corporations and senior executives on complex transactions across a wide range of sectors, in Israel and internationally, with a particular focus on mergers and acquisitions.",
-      "In addition to advising on corporate and capital markets matters and representing venture capital funds and startups in investment and fundraising transactions, Oren is regarded as a pioneer and leading attorney in Israel’s medical cannabis sector, and has played an active role in establishing joint ventures in several countries where activity in this field has been approved.",
-      "Between 1999 and 2003, Oren worked at Sullivan & Cromwell in New York, one of the most prestigious law firms in the United States, where he was involved in mergers and acquisitions worth billions of dollars.",
+  "Oren Shenkar advises leading corporations and senior executives on complex, high-stakes transactions across diverse sectors, both in Israel and internationally, with a sharp focus on mergers and acquisitions.",
+  "Beyond his sophisticated corporate and capital markets practice, where he regularly guides venture capital funds and startups through strategic fundraising rounds, Oren is widely recognized as a pioneer and preeminent legal expert in Israel’s medical cannabis sector, renowned for architecting cross-border joint ventures and regulatory frameworks globally.",
+  "Prior to founding the firm, Oren practiced at the New York headquarters of Sullivan & Cromwell, one of the most prestigious law firms in the United States, where he executed multi-billion-dollar mergers and acquisitions.",
     ],
     educationHe: [
       "תואר ראשון במשפטים (LL.B.), האוניברסיטה העברית, 1995 (בהצטיינות).",
@@ -55,12 +55,12 @@ export const TEAM_MEMBERS: TeamMember[] = [
     nameHe: "עו״ד שרה דויד",
     nameEn: "Adv. Sarah David",
     bioHe: [
-      "עו״ד שרה דויד מלווה תאגידים ממגוון סקטורים עסקיים, בדגש על גיוסי הון, מיזוגים ורכישות ועסקאות מסחריות. בנוסף, שרה מעניקה ייעוץ שוטף ליזמים, משקיעים פרטיים ולתאגידים במגוון ההיבטים המשפטיים של פעילותם המקומית והבינלאומית, לרבות בהיבטי ממשל תאגידי, מימון ונושאים מסחריים אחרים.",
-      "שרה הצטרפה למשרדנו לאחר שהתמחתה במחלקה למשפט בין-לאומי בייעוץ וחקיקה תחת המשנה ליועץ המשפטי לממשלה.",
+  "עו״ד שרה דויד מלווה תאגידים ממגוון סקטורים עסקיים, בדגש על גיוסי הון, מיזוגים ורכישות ועסקאות מסחריות. בנוסף, שרה מעניקה ייעוץ שוטף ליזמים, משקיעים פרטיים ולתאגידים במגוון ההיבטים המשפטיים של פעילותם המקומית והבינלאומית, לרבות בהיבטי ממשל תאגידי, מימון ונושאים מסחריים אחרים.",
+  "שרה הצטרפה למשרד לאחר עבודה במחלקה למשפט בין-לאומי בייעוץ וחקיקה תחת המשנה ליועץ המשפטי לממשלה, והפכה לשותפה בשנת 2026.",
     ],
     bioEn: [
-      "Adv. Sarah David advises corporations across a variety of business sectors, with an emphasis on fundraising, mergers and acquisitions, and commercial transactions. Sarah also provides ongoing counsel to entrepreneurs, private investors and corporations on a broad range of legal matters relating to their domestic and international activity, including corporate governance, financing and other commercial matters.",
-      "Sarah joined our firm after completing her internship in the International Law Department of the Counseling and Legislation Division, under the Deputy Attorney General.",
+  "Adv. Sarah David specializes in commercial and corporate law, with an emphasis on investments and venture capital, M&A and cross-border commercial transactions in various business fields. Sarah also provides ongoing counsel to entrepreneurs, companies, investors and VC funds in the various legal aspects of their local and international operations, including corporate governance, financing and other commercial matters.",
+  "Prior to joining the firm, Sarah worked at the Office of the Deputy Attorney General (International Law). Sarah was made partner in 2026.",
     ],
     educationHe: ["תואר ראשון במשפטים (LL.B), אוניברסיטת בר-אילן, 2019"],
     educationEn: ["LL.B., Bar-Ilan University, 2019"],
@@ -76,12 +76,12 @@ export const TEAM_MEMBERS: TeamMember[] = [
     nameHe: "עו״ד יאיר תורגמן",
     nameEn: "Adv. Yair Turgeman",
     bioHe: [
-      "עו״ד יאיר תורגמן מלווה עסקאות רכישות ומיזוגים, השקעות הון סיכון ומיזמים בינלאומיים. בנוסף, יאיר מעניק ייעוץ שוטף לתאגידים במגוון ההיבטים המשפטיים של פעילותם, לרבות בהיבטי ממשל תאגידי, מימון ונושאים מסחריים אחרים.",
-      "יאיר הצטרף למשרדנו לאחר מספר שנים בהם עסק בליטיגציה אזרחית וייצג את המדינה וגופים מוסדיים מובילים במשק.",
+  "עו”ד יאיר תורגמן מלווה עסקאות רכישות ומיזוגים, השקעות הון סיכון ומיזמים בינלאומיים. בנוסף, יאיר מעניק ייעוץ שוטף לתאגידים במגוון ההיבטים המשפטיים של פעילותם, לרבות בהיבטי ממשל תאגידי, מימון ונושאים מסחריים אחרים.",
+  "יאיר הצטרף למשרדנו לאחר מספר שנים שבהן עסק בליטיגציה אזרחית וייצג את המדינה וגופים מוסדיים מובילים במשק. יאיר הפך לשותף בשנת 2026.",
     ],
     bioEn: [
-      "Adv. Yair Turgeman advises on mergers and acquisitions, venture capital investments and international ventures. Yair also provides ongoing counsel to corporations on a broad range of legal matters relating to their activity, including corporate governance, financing and other commercial matters.",
-      "Yair joined our firm after several years of practice in civil litigation, during which he represented the State of Israel and leading institutional clients.",
+  "Adv. Yair Turgeman specializes in mergers and acquisitions, venture capital financing, and international commercial ventures. He also provides ongoing counsel to domestic and foreign corporations, with particular expertise in corporate governance, financing and strategic commercial transactions.",
+  "Prior to joining the firm, Yair spent several years handling complex civil litigation, while representing the State of Israel and prominent institutional entities. Yair was made partner in 2026.",
     ],
     educationHe: [
       "תואר ראשון במשפטים (LL.B), הקריה האקדמית אונו, 2015",
@@ -106,7 +106,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
       "עו״ד תומר לקס מתמחה במשפט מסחרי, דיני תאגידים, מיזוגים ורכישות ועסקאות בינלאומיות. תומר החל את דרכו המשפטית כמתמחה במשרדנו ושב למשרד כעורך דין עם הסמכתו.",
     ],
     bioEn: [
-      "Adv. Tomer Laks specializes in commercial law, corporate law, mergers and acquisitions, and international transactions. Tomer began his legal career as an intern at our firm and returned as an attorney upon his admission to the bar.",
+  "Adv. Tomer Laks specializes in corporate law, mergers and acquisitions, and international commercial transactions. Following his internship at the firm, Tomer returned to Shenkar & Co. as an associate upon his admission to the bar.",
     ],
     educationHe: [
       "תואר ראשון במשפטים (LL.B), אוניברסיטת תל אביב, 2020",
@@ -134,8 +134,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
       "דון הצטרף לצוות עורכי הדין לאחר השלמת התמחות במשרדנו ומעבר מבחני הלשכה בהצלחה.",
     ],
     bioEn: [
-      "Adv. Don Emil Rantissi practices commercial and corporate law, with a focus on mergers and acquisitions. Don provides comprehensive guidance and counsel to private clients and corporations, addressing the full range of legal aspects relating to their activity.",
-      "Don joined the firm’s team of attorneys after completing his internship at our firm and successfully passing the bar examinations.",
+      "Adv. Don Emil Rantissi practices general commercial and corporate law, with a focus on mergers and acquisitions. He provides comprehensive day-to-day counsel to investors and corporates, addressing the full spectrum of their commercial and operational activities. Don joined the firm as an associate following the completion of his internship at our firm.",
     ],
     educationHe: ["תואר ראשון במשפטים (LL.B), המרכז האקדמי רמת גן, 2023"],
     educationEn: ["LL.B., Ramat Gan Academic Center, 2023"],
@@ -143,27 +142,5 @@ export const TEAM_MEMBERS: TeamMember[] = [
     admissionEn: ["Israel Bar Association, 2024"],
     photo: "/images/team1/don.jpg",
   },
-  {
-    slug: "dana-lev-ran",
-    email: "Dana@shenkarlaw.co.il",
-    titleHe: "עורכת דין",
-    titleEn: "Attorney",
-    nameHe: "עו״ד דנה לב-רן",
-    nameEn: "Adv. Dana Lev-Ran",
-    bioHe: [
-      "עו״ד דנה לב-רן עוסקת במשפט מסחרי, דיני תאגידים, מיזוגים ורכישות ועסקאות בינלאומיות. דנה הצטרפה אלינו לאחר התמחות במשרד בוטיק מוביל בתחום הליטיגציה.",
-    ],
-    bioEn: [
-      "Adv. Dana Lev-Ran practices commercial law, corporate law, mergers and acquisitions, and international transactions. Dana joined our firm after completing her internship at a leading boutique litigation firm.",
-    ],
-    educationHe: [
-      "תואר ראשון במשפטים (LL.B), המכללה למינהל, 2023 (בהצטיינות).",
-    ],
-    educationEn: [
-      "LL.B., The College of Management Academic Studies, 2023 (with honors).",
-    ],
-    admissionHe: ["לשכת עורכי הדין בישראל, 2024"],
-    admissionEn: ["Israel Bar Association, 2024"],
-    photo: "/images/team1/dana.jpg",
-  },
+
 ];

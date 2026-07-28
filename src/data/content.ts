@@ -2,9 +2,9 @@ export type Lang = "he" | "en";
 
 export const SITE = {
   domain: "https://shenkarlaw.co.il",
-  email: "Office@shenkarlaw.co.il",
-  phone: "03-7408000",
-  fax: "03-5474940",
+  email: "Office@ShenkarLaw.co.il",
+  phone: "+972-3-7408000",
+  fax: "+972-3-5474940",
   addressHe: "מגדל רוגובין תדהר, קומה 12, דרך מנחם בגין 11, רמת גן, 5268104",
   addressEn: "Rogovin Tidhar Tower, 11 Menachem Begin Rd. (12th floor), Ramat Gan 5268104",
 };
@@ -76,7 +76,7 @@ export const PRACTICE_AREAS = {
         num: "01",
         slug: "mergers-acquisitions",
         name: "מיזוגים ורכישות",
-        desc: "תחום המיזוגים והרכישות (M&A) עוסק בליווי משפטי מקיף של עסקאות מורכבות, שבהן חברות נרכשות, נמכרות או מתמזגות. צוות המשרד מוביל את הלקוחות בכל שלבי העסקה - מבדיקת נאותות מעמיקה, דרך תכנון מבנה העסקה וניהול משא ומתן, ועד לעריכת כלל ההסכמים והטיפול באישורים רגולטוריים. אנו פועלים לצד מנהלים, יזמים ומשקיעים כדי לבנות עסקאות בטוחות, יעילות ויצירתיות, וללוות את החברות גם לאחר השלמת העסקה. עבודה בתחום מאפשרת חשיפה לעסקאות משמעותיות במשק, חשיבה אסטרטגית ויישום משפט מסחרי ברמה הגבוהה ביותר.",
+        desc: "We provide comprehensive legal support for complex transactions involving the acquisition, sale, or merger of corporate entities. Our firm’s team seamlessly guides clients through every phase of the M&A lifecycle, from conducting meticulous due diligence and optimizing transaction structures, to executing negotiations, drafting definitive agreements and securing necessary regulatory approvals. Working hand-in-hand with corporate executives, entrepreneurs, and investors, we design creative, secure, and robust frameworks for transactions, providing continuous advisory support long after closing. Our practice combines high-level strategic thinking and top-tier legal acumen to seamlessly execute the market’s most significant transactions.",
       },
       {
         num: "02",
@@ -118,37 +118,37 @@ export const PRACTICE_AREAS = {
         num: "01",
         slug: "mergers-acquisitions",
         name: "Mergers & Acquisitions",
-        desc: "The mergers and acquisitions (M&A) practice provides comprehensive legal support for complex transactions in which companies are acquired, sold or merged. The firm’s team leads clients through every stage of the transaction - from in-depth due diligence, through transaction structuring and negotiations, to drafting all agreements and handling regulatory approvals. We work alongside executives, entrepreneurs and investors to build secure, efficient and creative transactions, and continue advising companies after closing. The practice provides exposure to significant market transactions, strategic thinking and commercial law at the highest level.",
+        desc: "TWe provide comprehensive legal support for complex transactions involving the acquisition, sale, or merger of corporate entities. Our firm’s team seamlessly guides clients through every phase of the M&A lifecycle, from conducting meticulous due diligence and optimizing transaction structures, to executing negotiations, drafting definitive agreements and securing necessary regulatory approvals. Working hand-in-hand with corporate executives, entrepreneurs, and investors, we design creative, secure, and robust frameworks for transactions, providing continuous advisory support long after closing. Our practice combines high-level strategic thinking and top-tier legal acumen to seamlessly execute the market’s most significant transactions.",
       },
       {
         num: "02",
         slug: "high-tech-venture-capital",
         name: "High-Tech & Venture Capital",
-        desc: "The firm’s high-tech and venture capital practice focuses on advising technology companies, entrepreneurs and investors throughout the company’s entire life cycle - from early formation stages, through fundraising rounds, to strategic transactions and exits. We lead complex investment processes, draft and manage investment agreements, founders’ agreements, service contracts, option grants and more, combining deep business understanding with high-level legal expertise.",
+        desc: "Our high-tech and venture capital practice advises technology companies, entrepreneurs, and investors throughout every phase of the corporate lifecycle. From early-stage formation and funding rounds to strategic transactions and exits, we offer end-to-end strategic counsel that drives growth and protects enterprise value. We guide complex financing processes and structure pivotal operational architecture – including founders’ agreements, investment agreements, service contracts, and equity incentive plans – combining deep industry intelligence with elite transactional execution.",
       },
       {
         num: "03",
         slug: "international-transactions",
         name: "International Transactions",
-        desc: "The firm’s international transactions practice focuses on advising clients on cross-border activity, including complex transactions with foreign parties, international regulation, and investments abroad and in Israel. We represent companies, investment funds, entrepreneurs and investors in international commercial transactions, cooperation agreements, distribution arrangements, acquisitions and sales in the global market, while working regularly with foreign law firms and international institutional bodies. Our work combines business understanding of different markets with broad legal knowledge in contracts, corporate law and international regulation.",
+        desc: "Our international transactions practice guides clients through cross-border operations, including complex transactions with foreign parties, international regulatory compliance, and strategic investments both abroad and in Israel. We represent domestic and foreign companies, investment funds, entrepreneurs and venture capitalists in international commercial transactions, cross-border joint ventures, international distribution arrangements, and acquisitions and sales in the global market. Collaborating frequently with leading foreign law firms and global financial institutions, our team seamlessly blends sharp market intelligence with a sophisticated understanding of international commercial law.",
       },
       {
         num: "04",
-        slug: "commercial-ongoing-counsel",
-        name: "Commercial & Ongoing Counsel",
-        desc: "This practice provides ongoing legal counsel to companies, actively advising on all business and contractual aspects of their operations. We assist companies with contract management, supplier and customer agreements, risk management, commercial transactions, regulation and day-to-day operations, as well as strategic guidance on corporate structure and corporate governance.",
+        slug: "Corporate & General Commercial Counsel",
+        name: "Corporate & General Commercial Counsel",
+        desc: "We serve as dedicated outside general counsel, actively advising companies on the complete spectrum of commercial and operational matters. Our team provides hands-on guidance on contract management, supplier and customer agreements, risk mitigation, commercial transactions, regulatory compliance, and day-to-day operations, as well as strategic counsel on corporate structuring, board advisory, and corporate governance.",
       },
       {
         num: "05",
         slug: "foreign-embassies",
         name: "Foreign Embassies",
-        desc: "Representation of foreign embassies in their activity in Israel.",
+        desc: "Shenkar & Co. offers specialized, highly confidential legal counsel to foreign diplomatic missions and embassies operating within the State of Israel. We handle intricate real estate portfolios, diplomatic employment frameworks, local regulatory compliance, and general operational matters, navigating the unique intersecting boundaries of local law and international diplomatic protocols.",
       },
       {
         num: "06",
         slug: "real-estate",
         name: "Real Estate",
-        desc: "Our firm provides comprehensive legal support in real estate purchase and sale transactions, including representation in residential and commercial deals, as well as advising and representing developers and contractors in complex real estate transactions in Israel. The firm has extensive experience advising on various real estate projects, including initiation, betterment and development, income-producing real estate, urban renewal and real estate financing.",
+        desc: "Our firm delivers comprehensive legal support in real estate acquisitions and dispositions, representing clients in premium residential and commercial transactions, as well as advising developers and contractors on complex real estate projects across Israel. The firm has extensive experience guiding diverse real estate projects, including project initiation, betterment, development, income-producing real estate, urban renewal initiatives, and project financing.",
       },
     ],
   },
@@ -167,9 +167,9 @@ export const ABOUT = {
     label: "About",
     title: "The Firm",
     body: [
-      "Shenkar & Co. is a boutique law firm specializing in complex commercial transactions, mergers and acquisitions, and venture capital. The firm advises Israeli and international companies, institutional investors and entrepreneurs on high-value projects.",
-      "With decades of experience and deep professional expertise, our team delivers precise, personal service - from inception through closing.",
-    ],
+  "Shenkar & Co. is a premier boutique law firm specializing in navigating sophisticated corporate and international commercial matters. We provide our clients with the highest level of professional service, driven by personal commitment, sharp professional insight, and enduring relationships built on results. We represent a distinguished portfolio of market leaders, including investment funds, technology enterprises, and venture capital investors, and regularly work alongside Israel's leading law firms on sophisticated domestic and cross-border transactions. Our deep transactional experience spans complex domestic and international mergers and acquisitions, investment rounds, corporate financing, joint ventures, and more.",
+  "Recognized annually by Dun’s 100 among Israel’s leading practices in M&A, investment funds, technology and international commercial law, Shenkar & Co. combines the capabilities of a top-tier practice with the responsiveness and personal attention of a boutique firm.",
+],
   },
 } as const;
 

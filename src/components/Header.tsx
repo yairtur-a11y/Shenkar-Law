@@ -79,7 +79,7 @@ export default function Header({ lang }: { lang: Lang }) {
       <div className="relative mx-auto flex h-[76px] w-[min(96%,1500px)] items-center">
         <Link
           href={lang === "he" ? "/" : "/en"}
-          className={`${brandPositionClass} inline-flex h-[76px] items-center whitespace-nowrap leading-none text-ivory/90 no-underline transition-colors hover:text-gold ${brandTypographyClass}`}
+          className={`${brandPositionClass} inline-flex h-[76px] items-center whitespace-nowrap leading-[1.2] text-ivory/90 no-underline transition-colors hover:text-gold ${brandTypographyClass}`}
           style={
             lang === "he"
               ? { fontFamily: "'Assistant', Arial, sans-serif" }
