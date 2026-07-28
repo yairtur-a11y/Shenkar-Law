@@ -67,7 +67,9 @@ export default function Header({ lang }: { lang: Lang }) {
   const brandText = lang === "he" ? "שנקר ושות׳" : "Shenkar & Co.";
 
   const brandPositionClass =
-    lang === "he" ? "absolute right-[-18px]" : "absolute left-[-18px]";
+  lang === "he"
+    ? "absolute right-0 md:right-[-18px]"
+    : "absolute left-0 md:left-[-18px]";
 
   const brandTypographyClass =
     lang === "he"
