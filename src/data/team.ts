@@ -142,5 +142,25 @@ export const TEAM_MEMBERS: TeamMember[] = [
     admissionEn: ["Israel Bar Association, 2024"],
     photo: "/images/team1/don.jpg",
   },
+  {
+    slug: "shay-amar",
+    email: "Shay@shenkarlaw.co.il",
+    titleHe: "עורך דין",
+    titleEn: "Attorney",
+    nameHe: "עו״ד שי עמר",
+    nameEn: "Adv. Shay Amar",
+    bioHe: [
+      "עו״ד שי עמר מתמחה במשפט מסחרי, דיני תאגידים, מיזוגים ורכישות ועסקאות בינלאומיות. שי הצטרף למשרדנו לאחר התמחות במחלקת חדלות פירעון והבראת חברות באחד המשרדים הגדולים בארץ.",
+    ],
+    bioEn: [
+      "Adv. Shay Amar specializes in commercial and corporate law, mergers and acquisitions, and international transactions. Shay joined the firm following his internship in the Insolvency and Corporate Restructuring department of one of Israel’s leading law firms.",
+    ],
+    educationHe: ["תואר ראשון במשפטים (LL.B), המסלול האקדמי המכללה למנהל, 2024"],
+    educationEn: ["LL.B., The College of Management Academic Studies, 2024"],
+    admissionHe: ["לשכת עורכי הדין בישראל, 2026"],
+    admissionEn: ["Israel Bar Association, 2026"],
+    // No photo yet: the card shows the initials placeholder until one is added
+    photo: "",
+  },
 
 ];
