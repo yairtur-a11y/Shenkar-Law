@@ -17,7 +17,7 @@ export default function Hero({ lang }: { lang: Lang }) {
     >
       <Image
         src="/reka.png"
-        alt="Modern city skyline"
+        alt={lang === "he" ? "קו רקיע של מגדלים מודרניים" : "Modern city skyline"}
         fill
         priority
         sizes="100vw"

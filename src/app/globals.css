@@ -259,3 +259,21 @@ nav[dir="ltr"] .nav-dropdown-menu {
   border-color: rgba(184, 150, 90, .48);
   transform: translateY(-2px);
 }
+/* "Skip to main content" link: hidden until it receives keyboard focus */
+.skip-link {
+  position: fixed;
+  top: 8px;
+  inset-inline-start: 8px;
+  z-index: 100;
+  padding: 10px 18px;
+  background: #B8965A;
+  color: #0A0E1A;
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-150%);
+  transition: transform .15s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}

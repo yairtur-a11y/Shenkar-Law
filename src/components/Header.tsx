@@ -33,13 +33,12 @@ function Dropdown({
         </span>
       </Link>
 
-      <div className="nav-dropdown-menu" role="menu">
+      <div className="nav-dropdown-menu">
         {items.map((item) => (
           <Link
             key={item.href}
             href={item.href}
             className={dropdownLinkClass}
-            role="menuitem"
           >
             {item.label}
           </Link>
@@ -84,7 +83,7 @@ export default function Header({ lang }: { lang: Lang }) {
           className={`${brandPositionClass} inline-flex h-[76px] items-center whitespace-nowrap leading-[1.2] text-ivory/90 no-underline transition-colors hover:text-gold ${brandTypographyClass}`}
           style={
             lang === "he"
-              ? { fontFamily: "'Assistant', Arial, sans-serif" }
+              ? { fontFamily: "var(--font-brand), Arial, sans-serif" }
               : undefined
           }
           aria-label="Shenkar & Co. Law Firm"

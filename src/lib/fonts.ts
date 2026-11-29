@@ -1,4 +1,13 @@
-import { Cormorant_Garamond, Noto_Sans_Hebrew } from "next/font/google";
+import { Assistant, Cormorant_Garamond, Noto_Sans_Hebrew } from "next/font/google";
+
+// Font of the Hebrew firm name in the header. It used to be requested by
+// name only and never loaded, so browsers silently fell back to Arial.
+const brand = Assistant({
+  subsets: ["hebrew", "latin"],
+  weight: ["400"],
+  variable: "--font-brand",
+  display: "swap",
+});
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -14,4 +23,4 @@ const body = Noto_Sans_Hebrew({
   display: "swap",
 });
 
-export const fontClassName = `${cormorant.variable} ${body.variable}`;
+export const fontClassName = `${cormorant.variable} ${body.variable} ${brand.variable}`;

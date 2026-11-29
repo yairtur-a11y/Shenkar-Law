@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "../globals.css";
 import { fontClassName } from "@/lib/fonts";
 import { SITE_METADATA, pageMetadata } from "@/lib/seo";
+import { Analytics } from "@vercel/analytics/next";
+import StructuredData from "@/components/StructuredData";
 
 // Root layout for the Hebrew site (everything outside /en).
 export const metadata: Metadata = {
@@ -17,7 +19,11 @@ export const metadata: Metadata = {
 export default function HebrewRootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="he" dir="rtl" className={fontClassName}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <StructuredData lang="he" />
+        <Analytics />
+      </body>
     </html>
   );
 }

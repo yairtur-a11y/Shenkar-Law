@@ -6,8 +6,14 @@ export default function PageShell({ lang, children }: { lang: Lang; children: Re
   const ui = UI[lang];
   return (
     <div className="site-shell" lang={ui.lang} dir={ui.dir}>
+      {/* Keyboard users can jump past the navigation straight to the content */}
+      <a href="#main" className="skip-link">
+        {lang === "he" ? "דלג לתוכן הראשי" : "Skip to main content"}
+      </a>
       <Header lang={lang} />
-      <main>{children}</main>
+      <main id="main" tabIndex={-1} className="outline-none">
+        {children}
+      </main>
       <Footer lang={lang} />
     </div>
   );
