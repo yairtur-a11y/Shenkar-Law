@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const base = "https://shenkarlaw.co.il";
+import { SITE_URL as base } from "@/lib/seo";
 
 export default function robots(): MetadataRoute.Robots {
   return {

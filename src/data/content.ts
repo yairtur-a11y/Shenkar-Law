@@ -1,7 +1,7 @@
 export type Lang = "he" | "en";
 
 export const SITE = {
-  domain: "https://shenkarlaw.co.il",
+  domain: "https://www.shenkarlaw.co.il",
   email: "Office@ShenkarLaw.co.il",
   phone: "+972-3-7408000",
   fax: "+972-3-5474940",
@@ -55,7 +55,7 @@ export const HOME = {
     location: "תל אביב · ישראל",
     introHeading: "שנקר ושות׳ - משרד עו״ד בוטיק",
     introBody: [
-      "שנקר ושות' הוא משרד בוטיק מוביל המתמחה בדיני תאגידים ובמשפט עסקי בינלאומי. המשרד מספק ללקוחותיו שירות ברמה המקצועית הגבוהה ביותר, עם מעורבות אישית, מסירות ויחסי אנוש מצוינים. המשרד מייצג את הלקוחות המובילים והגדולים ביותר במשק (קרנות השקעה, חברות הי-טק, משקיעי הון סיכון) ופועל מול משרדי עורכי הדין הגדולים והבולטים בישראל. המשרד מדורג מדי שנה בדירוג Dun’s 100 כאחד המשרדים הבולטים בישראל בתחומי המיזוגים והרכישות, קרנות השקעה, הייטק ומסחרי בינלאומי. משרד שנקר ושות׳ בעלי ניסיון משמעותי בליווי עסקאות מגוונות בארץ ובעולם, לרבות עסקאות M&A, סבבי השקעה, מימון, מיזמים משותפים ועסקאות מורכבות נוספות.",
+      "שנקר ושות' הוא משרד בוטיק מוביל המתמחה בדיני תאגידים ובמשפט עסקי בינלאומי. המשרד מספק ללקוחותיו שירות ברמה המקצועית הגבוהה ביותר, עם מעורבות אישית, מסירות ויחסי אנוש מצוינים. המשרד מייצג את הלקוחות המובילים והגדולים ביותר במשק (קרנות השקעה, חברות הייטק, משקיעי הון סיכון) ופועל מול משרדי עורכי הדין הגדולים והבולטים בישראל. המשרד מדורג מדי שנה בדירוג Dun’s 100 כאחד המשרדים הבולטים בישראל בתחומי המיזוגים והרכישות, קרנות השקעה, הייטק ומסחרי בינלאומי. משרד שנקר ושות׳ בעל ניסיון משמעותי בליווי עסקאות מגוונות בארץ ובעולם, לרבות עסקאות M&A, סבבי השקעה, מימון, מיזמים משותפים ועסקאות מורכבות נוספות.",
     ],
   },
   en: {
@@ -76,7 +76,7 @@ export const PRACTICE_AREAS = {
         num: "01",
         slug: "mergers-acquisitions",
         name: "מיזוגים ורכישות",
-        desc: "We provide comprehensive legal support for complex transactions involving the acquisition, sale, or merger of corporate entities. Our firm’s team seamlessly guides clients through every phase of the M&A lifecycle, from conducting meticulous due diligence and optimizing transaction structures, to executing negotiations, drafting definitive agreements and securing necessary regulatory approvals. Working hand-in-hand with corporate executives, entrepreneurs, and investors, we design creative, secure, and robust frameworks for transactions, providing continuous advisory support long after closing. Our practice combines high-level strategic thinking and top-tier legal acumen to seamlessly execute the market’s most significant transactions.",
+        desc: "המשרד מעניק ליווי משפטי מקיף בעסקאות מורכבות של רכישה, מכירה ומיזוג של תאגידים. צוות המשרד מלווה את הלקוחות לאורך כל שלבי העסקה – מבדיקת נאותות קפדנית ובניית מבנה העסקה המיטבי, דרך ניהול המשא ומתן וניסוח הסכמי העסקה, ועד קבלת האישורים הרגולטוריים הנדרשים. בעבודה צמודה עם מנהלים, יזמים ומשקיעים, אנו מתכננים מבני עסקה יצירתיים, בטוחים ויציבים, וממשיכים ללוות את הלקוחות גם לאחר השלמת העסקה. עבודתנו משלבת חשיבה אסטרטגית עם מומחיות משפטית ברמה הגבוהה ביותר, לביצוע מיטבי של העסקאות המשמעותיות במשק.",
       },
       {
         num: "02",
@@ -100,7 +100,7 @@ export const PRACTICE_AREAS = {
         num: "05",
         slug: "foreign-embassies",
         name: "שגרירויות זרות",
-        desc: "ייצוג שגרירויות זרות בפעילותן בישראל.",
+        desc: "משרד שנקר ושות׳ מעניק ייעוץ משפטי ייעודי, בדיסקרטיות מלאה, לנציגויות דיפלומטיות ולשגרירויות זרות הפועלות בישראל. אנו מטפלים בנכסי נדל״ן, בהסדרי העסקה של עובדי הנציגויות, בעמידה ברגולציה המקומית ובנושאים תפעוליים שוטפים, תוך התמודדות עם נקודות המפגש הייחודיות בין הדין הישראלי לבין כללי המשפט הדיפלומטי הבינלאומי.",
       },
       {
         num: "06",
@@ -118,7 +118,7 @@ export const PRACTICE_AREAS = {
         num: "01",
         slug: "mergers-acquisitions",
         name: "Mergers & Acquisitions",
-        desc: "TWe provide comprehensive legal support for complex transactions involving the acquisition, sale, or merger of corporate entities. Our firm’s team seamlessly guides clients through every phase of the M&A lifecycle, from conducting meticulous due diligence and optimizing transaction structures, to executing negotiations, drafting definitive agreements and securing necessary regulatory approvals. Working hand-in-hand with corporate executives, entrepreneurs, and investors, we design creative, secure, and robust frameworks for transactions, providing continuous advisory support long after closing. Our practice combines high-level strategic thinking and top-tier legal acumen to seamlessly execute the market’s most significant transactions.",
+        desc: "We provide comprehensive legal support for complex transactions involving the acquisition, sale, or merger of corporate entities. Our firm’s team seamlessly guides clients through every phase of the M&A lifecycle, from conducting meticulous due diligence and optimizing transaction structures, to executing negotiations, drafting definitive agreements and securing necessary regulatory approvals. Working hand-in-hand with corporate executives, entrepreneurs, and investors, we design creative, secure, and robust frameworks for transactions, providing continuous advisory support long after closing. Our practice combines high-level strategic thinking and top-tier legal acumen to seamlessly execute the market’s most significant transactions.",
       },
       {
         num: "02",
@@ -134,7 +134,7 @@ export const PRACTICE_AREAS = {
       },
       {
         num: "04",
-        slug: "Corporate & General Commercial Counsel",
+        slug: "commercial-ongoing-counsel",
         name: "Corporate & General Commercial Counsel",
         desc: "We serve as dedicated outside general counsel, actively advising companies on the complete spectrum of commercial and operational matters. Our team provides hands-on guidance on contract management, supplier and customer agreements, risk mitigation, commercial transactions, regulatory compliance, and day-to-day operations, as well as strategic counsel on corporate structuring, board advisory, and corporate governance.",
       },
@@ -159,8 +159,8 @@ export const ABOUT = {
     label: "אודות",
     title: "המשרד",
     body: [
-      "שנקר ושות׳ הוא משרד עורכי דין בוטיק המתמחה בעסקאות מסחריות מורכבות, מיזוגים ורכישות, ומימון סיכון. המשרד מלווה חברות ישראליות ובינלאומיות, משקיעים מוסדיים ויזמים בפרויקטים בעלי היקפים משמעותיים.",
-      "עם ניסיון של עשרות שנים ועומק מקצועי רב, הצוות שלנו מספק שירות אישי ומדויק - מהשלב הראשון ועד סגירת העסקה.",
+      "שנקר ושות׳ הוא משרד עורכי דין בוטיק מוביל, המתמחה בליווי עניינים תאגידיים ומסחריים בינלאומיים מורכבים. המשרד מעניק ללקוחותיו שירות ברמה המקצועית הגבוהה ביותר, המבוסס על מחויבות אישית, תובנה מקצועית חדה ויחסים ארוכי טווח הנשענים על תוצאות. אנו מייצגים לקוחות מובילים במשק, ובהם קרנות השקעה, חברות טכנולוגיה ומשקיעי הון סיכון, ועובדים באופן שוטף לצד משרדי עורכי הדין המובילים בישראל בעסקאות מורכבות בארץ ומחוצה לה. הניסיון העסקאי הרחב שלנו כולל מיזוגים ורכישות מקומיים ובינלאומיים, סבבי השקעה, מימון תאגידי, מיזמים משותפים ועוד.",
+      "שנקר ושות׳ מדורג מדי שנה בדירוג Dun’s 100 בין המשרדים המובילים בישראל בתחומי המיזוגים והרכישות, קרנות ההשקעה, הטכנולוגיה והמשפט המסחרי הבינלאומי, ומשלב את היכולות של משרד מהשורה הראשונה עם הזמינות והיחס האישי של משרד בוטיק.",
     ],
   },
   en: {
@@ -196,27 +196,3 @@ export const TICKER = {
   ],
 } as const;
 
-export const ACCESSIBILITY = {
-  he: {
-    label: "נגישות",
-    title: "הצהרת נגישות",
-    intro: "משרד שנקר ושות׳ רואה חשיבות רבה במתן שירות שוויוני לכלל הגולשים, ופועל להנגשת האתר בהתאם לתקנות שוויון זכויות לאנשים עם מוגבלות ולתקן הישראלי ת״י 5568 המבוסס על הנחיות WCAG 2.0 ברמת AA.",
-    sections: [
-      { heading: "רמת הנגישות באתר", body: "האתר תוכנן לעמוד ברמת נגישות AA, לרבות מבנה כותרות סמנטי, טקסט חלופי לתמונות, ניגודיות צבעים מותאמת ותמיכה בסיסית בניווט מקלדת." },
-      { heading: "החרגות ומגבלות ידועות", body: "ייתכן שחלקים מסוימים באתר טרם הונגשו במלואם או נמצאים בתהליך שיפור. אנו ממשיכים לפעול לשיפור הנגישות באופן שוטף." },
-      { heading: "פנייה בנושא נגישות", body: "נתקלתם בבעיית נגישות? נשמח לקבל פנייה ונפעל לתקנה בהקדם. ניתן ליצור קשר עם רכז/ת הנגישות של המשרד: [פרטים למילוי]." },
-    ],
-    updated: "תאריך עדכון ההצהרה: [תאריך עדכון]",
-  },
-  en: {
-    label: "Accessibility",
-    title: "Accessibility Statement",
-    intro: "Shenkar & Co. is committed to providing equal access to all visitors and works to make this website accessible in accordance with applicable Israeli accessibility requirements and WCAG 2.0 Level AA guidelines.",
-    sections: [
-      { heading: "Accessibility Level", body: "The site was designed to meet Level AA accessibility, including semantic headings, alternative text for images, adjusted color contrast and basic keyboard navigation support." },
-      { heading: "Known Limitations", body: "Some parts of the site may not yet be fully accessible or may be in the process of improvement. We continue to improve accessibility on an ongoing basis." },
-      { heading: "Accessibility Requests", body: "Encountered an accessibility issue? We would be glad to hear from you and will address it as soon as possible. Accessibility coordinator details: [to be completed]." },
-    ],
-    updated: "Statement last updated: [update date]",
-  },
-} as const;

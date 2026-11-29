@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { TEAM_MEMBERS } from "@/data/team";
 import { PRACTICE_AREAS } from "@/data/content";
 
-const base = "https://shenkarlaw.co.il";
+import { SITE_URL as base } from "@/lib/seo";
 
 const pages = [
   "",

@@ -1,5 +1,15 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  async redirects() {
+    return [
+      {
+        // Old English URL of this practice area (had spaces and "&" in it)
+        source: "/en/practice-areas/Corporate%20&%20General%20Commercial%20Counsel",
+        destination: "/en/practice-areas/commercial-ongoing-counsel",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

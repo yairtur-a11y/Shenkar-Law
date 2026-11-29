@@ -25,6 +25,7 @@ const CONTENT = {
         heading: "פנייה בנושא נגישות",
         body: [
           "ניתן לפנות אלינו בכל בקשה, שאלה, הערה או הצעה בנושא נגישות. בפנייה מומלץ לציין את מהות הבעיה, כתובת העמוד שבו נתקלתם בקושי, סוג הדפדפן והמכשיר שבו נעשה שימוש, וכן פרטי קשר לחזרה.",
+          "רכז הנגישות במשרד: עו״ד יאיר תורגמן.",
           "דוא״ל: Office@shenkarlaw.co.il",
           "טלפון: 03-7408000",
           "כתובת המשרד: דרך מנחם בגין 11, רמת גן",
@@ -38,7 +39,7 @@ const CONTENT = {
         ],
       },
     ],
-    updated: "הצהרת נגישות זו עודכנה לאחרונה ביום 1.6.2026.",
+    updated: "הצהרת נגישות זו עודכנה לאחרונה ביום 29.11.2026.",
   },
   en: {
     label: "Accessibility",
@@ -64,6 +65,7 @@ const CONTENT = {
         heading: "Accessibility Contact",
         body: [
           "You may contact us with any request, question, comment or suggestion regarding accessibility. When contacting us, please include a description of the issue, the relevant page address, the browser and device used, and your contact details.",
+          "Accessibility coordinator: Adv. Yair Turgeman.",
           "Email: Office@shenkarlaw.co.il",
           "Phone: 03-7408000",
           "Office address: 11 Menachem Begin Road, Ramat Gan",
@@ -77,7 +79,7 @@ const CONTENT = {
         ],
       },
     ],
-    updated: "This accessibility statement was last updated on June 1, 2026.",
+    updated: "This accessibility statement was last updated on November 29, 2026.",
   },
 };
 

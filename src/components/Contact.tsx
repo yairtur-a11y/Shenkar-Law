@@ -15,11 +15,19 @@ function mapsHref(address: string) {
 export default function Contact({ lang }: { lang: Lang }) {
   const ui = UI[lang];
 
-  const items =
+  // Phone and fax are always shown left-to-right (so the "+" stays in front,
+  // also on the Hebrew page) and in the body font used on the Hebrew site.
+  const items: {
+    k: string;
+    v: string;
+    href?: string;
+    external?: boolean;
+    ltr?: boolean;
+  }[] =
     lang === "he"
       ? [
-          { k: "טלפון", v: SITE.phone, href: phoneHref(SITE.phone) },
-          { k: "פקס", v: SITE.fax },
+          { k: "טלפון", v: SITE.phone, href: phoneHref(SITE.phone), ltr: true },
+          { k: "פקס", v: SITE.fax, ltr: true },
           { k: "דוא״ל", v: SITE.email, href: mailHref(SITE.email) },
           {
             k: "כתובת",
@@ -29,8 +37,8 @@ export default function Contact({ lang }: { lang: Lang }) {
           },
         ]
       : [
-          { k: "Phone", v: SITE.phone, href: phoneHref(SITE.phone) },
-          { k: "Fax", v: SITE.fax },
+          { k: "Phone", v: SITE.phone, href: phoneHref(SITE.phone), ltr: true },
+          { k: "Fax", v: SITE.fax, ltr: true },
           { k: "Email", v: SITE.email, href: mailHref(SITE.email) },
           {
             k: "Address",
@@ -62,12 +70,16 @@ export default function Contact({ lang }: { lang: Lang }) {
                   href={item.href}
                   target={item.external ? "_blank" : undefined}
                   rel={item.external ? "noopener noreferrer" : undefined}
-                  className="font-display text-[clamp(18px,2vw,26px)] font-light leading-snug text-ivory no-underline hover:text-gold"
+                  dir={item.ltr ? "ltr" : undefined}
+                  className={`${item.ltr ? "font-body justify-self-start" : "font-display"} text-[clamp(18px,2vw,26px)] font-light leading-snug text-ivory no-underline hover:text-gold`}
                 >
                   {item.v}
                 </a>
               ) : (
-                <span className="font-display text-[clamp(18px,2vw,26px)] font-light leading-snug text-ivory">
+                <span
+                  dir={item.ltr ? "ltr" : undefined}
+                  className={`${item.ltr ? "font-body justify-self-start" : "font-display"} text-[clamp(18px,2vw,26px)] font-light leading-snug text-ivory`}
+                >
                   {item.v}
                 </span>
               )}

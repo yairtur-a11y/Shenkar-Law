@@ -47,7 +47,7 @@ export default function Footer({ lang }: { lang: Lang }) {
             <p className="eyebrow mb-5">{ui.contactLabel}</p>
             <ul className="m-0 list-none space-y-3 p-0 text-sm leading-7 text-stone">
               <li>
-                <a href={phoneHref(SITE.phone)} className="hover:text-ivory">
+                <a href={phoneHref(SITE.phone)} dir="ltr" className="inline-block hover:text-ivory">
                   {SITE.phone}
                 </a>
               </li>
