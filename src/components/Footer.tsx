@@ -72,7 +72,7 @@ export default function Footer({ lang }: { lang: Lang }) {
 
         <div className="mt-14 flex flex-col gap-4 border-t border-rule pt-8 text-xs text-muted md:flex-row md:items-center md:justify-between">
           <p className="m-0">
-            © {year} {ui.firm}. {ui.rights}.
+            © {year} {ui.firm.replace(/\.$/, "")}. {ui.rights}.
           </p>
           <Link
             href={localized("/accessibility", lang)}

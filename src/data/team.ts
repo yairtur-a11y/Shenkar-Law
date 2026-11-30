@@ -28,7 +28,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
       "בין השנים 1999–2003 עבד אורן בפירמת Sullivan & Cromwell בניו יורק, המדורגת כאחת משלוש פירמות עורכי הדין היוקרתיות ביותר בארה״ב, שם היה מעורב בליווי עסקאות מיזוגים ורכישות בשווי מיליארדי דולרים.",
     ],
     bioEn: [
-  "Oren Shenkar advises leading corporations and senior executives on complex, high-stakes transactions across diverse sectors, both in Israel and internationally, with a sharp focus on mergers and acquisitions.",
+  "Adv. Oren Shenkar advises leading corporations and senior executives on complex, high-stakes transactions across diverse sectors, both in Israel and internationally, with a sharp focus on mergers and acquisitions.",
   "Beyond his sophisticated corporate and capital markets practice, where he regularly guides venture capital funds and startups through strategic fundraising rounds, Oren is widely recognized as a pioneer and preeminent legal expert in Israel’s medical cannabis sector, renowned for architecting cross-border joint ventures and regulatory frameworks globally.",
   "Prior to founding the firm, Oren practiced at the New York headquarters of Sullivan & Cromwell, one of the most prestigious law firms in the United States, where he executed multi-billion-dollar mergers and acquisitions.",
     ],
@@ -76,7 +76,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     nameHe: "עו״ד יאיר תורגמן",
     nameEn: "Adv. Yair Turgeman",
     bioHe: [
-  "עו”ד יאיר תורגמן מלווה עסקאות רכישות ומיזוגים, השקעות הון סיכון ומיזמים בינלאומיים. בנוסף, יאיר מעניק ייעוץ שוטף לתאגידים במגוון ההיבטים המשפטיים של פעילותם, לרבות בהיבטי ממשל תאגידי, מימון ונושאים מסחריים אחרים.",
+  "עו״ד יאיר תורגמן מלווה עסקאות רכישות ומיזוגים, השקעות הון סיכון ומיזמים בינלאומיים. בנוסף, יאיר מעניק ייעוץ שוטף לתאגידים במגוון ההיבטים המשפטיים של פעילותם, לרבות בהיבטי ממשל תאגידי, מימון ונושאים מסחריים אחרים.",
   "יאיר הצטרף למשרדנו לאחר מספר שנים שבהן עסק בליטיגציה אזרחית וייצג את המדינה וגופים מוסדיים מובילים במשק. יאיר הפך לשותף בשנת 2026.",
     ],
     bioEn: [

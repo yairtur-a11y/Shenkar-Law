@@ -37,7 +37,7 @@ export default function Ticker({ lang }: { lang: Lang }) {
         dir={isHebrew ? "rtl" : "ltr"}
       >
         <span>{item}</span>
-        <span className="mx-5 text-lg font-bold text-gold" aria-hidden>
+        <span className="mx-5 text-lg font-semibold text-gold" aria-hidden>
           •
         </span>
       </span>

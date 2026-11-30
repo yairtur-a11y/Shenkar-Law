@@ -11,14 +11,15 @@ const brand = Assistant({
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  // Only the weights the design actually uses (light headings, regular text)
+  weight: ["300", "400"],
   variable: "--font-cormorant",
   display: "swap",
 });
 
 const body = Noto_Sans_Hebrew({
   subsets: ["hebrew", "latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["300", "400", "500", "600"],
   variable: "--font-body",
   display: "swap",
 });

@@ -3,7 +3,7 @@ import { HOME, UI, type Lang } from "@/data/content";
 export default function Intro({ lang, compact = false }: { lang: Lang; compact?: boolean }) {
   const ui = UI[lang];
   const home = HOME[lang];
-  const body = compact ? home.introBody.slice(0, 1) : home.introBody;
+  const body = home.introBody;
 
   return (
     <section className={compact ? "bg-panel py-20" : "bg-panel py-24"} dir={ui.dir}>

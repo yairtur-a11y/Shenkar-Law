@@ -55,14 +55,18 @@ export const HOME = {
     location: "תל אביב · ישראל",
     introHeading: "שנקר ושות׳ - משרד עו״ד בוטיק",
     introBody: [
-      "שנקר ושות' הוא משרד בוטיק מוביל המתמחה בדיני תאגידים ובמשפט עסקי בינלאומי. המשרד מספק ללקוחותיו שירות ברמה המקצועית הגבוהה ביותר, עם מעורבות אישית, מסירות ויחסי אנוש מצוינים. המשרד מייצג את הלקוחות המובילים והגדולים ביותר במשק (קרנות השקעה, חברות הייטק, משקיעי הון סיכון) ופועל מול משרדי עורכי הדין הגדולים והבולטים בישראל. המשרד מדורג מדי שנה בדירוג Dun’s 100 כאחד המשרדים הבולטים בישראל בתחומי המיזוגים והרכישות, קרנות השקעה, הייטק ומסחרי בינלאומי. משרד שנקר ושות׳ בעל ניסיון משמעותי בליווי עסקאות מגוונות בארץ ובעולם, לרבות עסקאות M&A, סבבי השקעה, מימון, מיזמים משותפים ועסקאות מורכבות נוספות.",
+      "שנקר ושות' הוא משרד בוטיק מוביל המתמחה בדיני תאגידים ובמשפט עסקי בינלאומי. המשרד מספק ללקוחותיו שירות ברמה המקצועית הגבוהה ביותר, עם מעורבות אישית, מסירות ויחסי אנוש מצוינים.",
+      "המשרד מייצג את הלקוחות המובילים והגדולים ביותר במשק (קרנות השקעה, חברות הייטק, משקיעי הון סיכון) ופועל מול משרדי עורכי הדין הגדולים והבולטים בישראל. המשרד מדורג מדי שנה בדירוג Dun’s 100 כאחד המשרדים הבולטים בישראל בתחומי המיזוגים והרכישות, קרנות השקעה, הייטק ומסחרי בינלאומי.",
+      "משרד שנקר ושות׳ בעל ניסיון משמעותי בליווי עסקאות מגוונות בארץ ובעולם, לרבות עסקאות M&A, סבבי השקעה, מימון, מיזמים משותפים ועסקאות מורכבות נוספות.",
     ],
   },
   en: {
     location: "Tel Aviv · Israel",
     introHeading: "Shenkar & Co. - Boutique Law Firm",
     introBody: [
-      "Shenkar & Co. is a leading boutique firm specializing in corporate law and international business law. The firm provides its clients with the highest level of professional service, marked by personal involvement, dedication and excellent client relationships. The firm represents leading and major clients in the market, including investment funds, high-tech companies and venture capital investors, and works opposite Israel’s largest and most prominent law firms. The firm is ranked annually by Dun’s 100 as one of Israel’s prominent firms in the fields of mergers and acquisitions, investment funds, high-tech and international commercial law. Shenkar & Co. has significant experience advising on a wide range of transactions in Israel and abroad, including M&A transactions, investment rounds, financing, joint ventures and other complex transactions.",
+      "Shenkar & Co. is a leading boutique firm specializing in corporate law and international business law. The firm provides its clients with the highest level of professional service, marked by personal involvement, dedication and excellent client relationships.",
+      "The firm represents leading and major clients in the market, including investment funds, high-tech companies and venture capital investors, and works opposite Israel’s largest and most prominent law firms. The firm is ranked annually by Dun’s 100 as one of Israel’s prominent firms in the fields of mergers and acquisitions, investment funds, high-tech and international commercial law.",
+      "Shenkar & Co. has significant experience advising on a wide range of transactions in Israel and abroad, including M&A transactions, investment rounds, financing, joint ventures and other complex transactions.",
     ],
   },
 } as const;
