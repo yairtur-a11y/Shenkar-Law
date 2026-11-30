@@ -30,6 +30,15 @@ export default function StructuredData({ lang }: { lang: Lang }) {
       postalCode: "5268104",
       addressCountry: "IL",
     },
+    // Sunday–Thursday 08:00–20:00; closed Friday and Saturday
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+        opens: "08:00",
+        closes: "20:00",
+      },
+    ],
     areaServed: { "@type": "Country", name: "Israel" },
     knowsAbout: PRACTICE_AREAS[lang].items.map((area) => area.name),
     employee: TEAM_MEMBERS.map((member) => ({
