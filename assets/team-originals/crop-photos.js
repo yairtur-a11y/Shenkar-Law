@@ -5,7 +5,7 @@ const R = 0.52, TOP = 0.08, OUT_W = 900, OUT_H = 1200;
 // hairTop, chin, faceCenterX in original pixels
 const people = {
   don:   { src: "don.jpg",   top: 58,  chin: 711, cx: 712 },
-  dikla: { src: "dikla.jpg", top: 60,  chin: 617, cx: 645 },
+  // dikla: edited photo delivered at 900x1200 (dikla-edited.jpg); copied as-is, not cropped here
   yair:  { src: "yair.webp", top: 83,  chin: 851, cx: 520, out: "yair-photo.jpg" },
   shay:  { src: "shay.jpg",  top: 108, chin: 579, cx: 545 },
   sarah: { src: "sarah.jpg", top: 72,  chin: 554, cx: 725 },
