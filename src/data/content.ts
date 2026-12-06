@@ -171,7 +171,7 @@ export const ABOUT = {
     title: "המשרד",
     body: [
       "שנקר ושות׳ הוא משרד עורכי דין בוטיק מוביל, המתמחה במיזוגים ורכישות, הון סיכון ודיני תאגידים. המשרד מעניק ללקוחותיו שירות ברמה המקצועית הגבוהה ביותר, המבוסס על מחויבות אישית, תובנה מקצועית חדה ויחסים ארוכי טווח הנשענים על תוצאות. אנו מייצגים לקוחות מובילים במשק, ובהם קרנות השקעה, חברות טכנולוגיה ומשקיעי הון סיכון, ועובדים באופן שוטף לצד משרדי עורכי הדין המובילים בישראל בעסקאות מורכבות בארץ ומחוצה לה. הניסיון העסקאי הרחב שלנו כולל מיזוגים ורכישות, סבבי השקעה, מימון תאגידי, עסקאות חוצות גבולות, מיזמים משותפים ועוד.",
-      "שנקר ושות׳ מדורג מדי שנה בדירוג Dun’s 100 בין המשרדים המובילים בישראל בתחומי המיזוגים והרכישות, קרנות ההשקעה, הטכנולוגיה והמשפט המסחרי הבינלאומי, ומשלב את היכולות של משרד מהשורה הראשונה עם הזמינות והיחס האישי של משרד בוטיק.",
+      "שנקר ושות׳ משלב את היכולות של משרד מהשורה הראשונה עם הזמינות והיחס האישי של משרד בוטיק.",
     ],
   },
   en: {
@@ -179,7 +179,7 @@ export const ABOUT = {
     title: "The Firm",
     body: [
   "Shenkar & Co. is a premier boutique law firm focused on mergers and acquisitions, venture capital and corporate law. We provide our clients with the highest level of professional service, driven by personal commitment, sharp professional insight, and enduring relationships built on results. We represent a distinguished portfolio of market leaders, including investment funds, technology enterprises, and venture capital investors, and regularly work alongside Israel's leading law firms on sophisticated domestic and cross-border transactions. Our deep transactional experience spans complex domestic and cross-border mergers and acquisitions, investment rounds, corporate financing, joint ventures, and more.",
-  "Recognized annually by Dun’s 100 among Israel’s leading practices in M&A, investment funds, technology and international commercial law, Shenkar & Co. combines the capabilities of a top-tier practice with the responsiveness and personal attention of a boutique firm.",
+  "Shenkar & Co. combines the capabilities of a top-tier practice with the responsiveness and personal attention of a boutique firm.",
 ],
   },
 } as const;

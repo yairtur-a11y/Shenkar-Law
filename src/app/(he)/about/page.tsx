@@ -7,7 +7,7 @@ export const metadata: Metadata = pageMetadata({
   lang: "he",
   path: "/about",
   title: "אודות",
-  description: "שנקר ושות׳ הוא משרד עורכי דין בוטיק מוביל המתמחה במיזוגים ורכישות, הון סיכון ודיני תאגידים, ומדורג מדי שנה ב-Dun’s 100.",
+  description: "שנקר ושות׳ הוא משרד עורכי דין בוטיק מוביל המתמחה במיזוגים ורכישות, הון סיכון ודיני תאגידים.",
 });
 
 export default function Page() {
