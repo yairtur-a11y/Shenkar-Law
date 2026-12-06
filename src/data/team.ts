@@ -159,8 +159,25 @@ export const TEAM_MEMBERS: TeamMember[] = [
     educationEn: ["LL.B., The College of Management Academic Studies, 2024"],
     admissionHe: ["לשכת עורכי הדין בישראל, 2026"],
     admissionEn: ["Israel Bar Association, 2026"],
-    // No photo yet: the card shows the initials placeholder until one is added
-    photo: "",
+    photo: "/images/team1/shay.jpg",
   },
-
+  {
+    slug: "dikla-levi",
+    email: "Office@ShenkarLaw.co.il",
+    titleHe: "מנהלת המשרד",
+    titleEn: "Office Manager",
+    nameHe: "דקלה לוי",
+    nameEn: "Dikla Levi",
+    bioHe: [
+      "דקלה לוי היא מנהלת המשרד, ואחראית על ניהולו השוטף ועל התיאום מול לקוחות המשרד. דקלה מלווה את צוות המשרד בכל ההיבטים המנהליים והתפעוליים של פעילותו.",
+    ],
+    bioEn: [
+      "Dikla Levi is the firm’s Office Manager, responsible for its day-to-day management and for coordination with the firm’s clients. Dikla supports the team across all administrative and operational aspects of the firm’s work.",
+    ],
+    educationHe: [],
+    educationEn: [],
+    admissionHe: [],
+    admissionEn: [],
+    photo: "/images/team1/dikla.jpg",
+  },
 ];

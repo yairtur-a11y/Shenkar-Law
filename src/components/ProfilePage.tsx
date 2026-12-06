@@ -75,6 +75,7 @@ export default function ProfilePage({ lang, slug }: { lang: Lang; slug: string }
               ))}
             </div>
 
+            {(education.length > 0 || admission.length > 0) && (
             <div className="mt-12 grid gap-10 md:grid-cols-2">
               <section>
                 <h2 className="mb-4 font-display text-3xl font-normal text-ivory">
@@ -116,6 +117,7 @@ export default function ProfilePage({ lang, slug }: { lang: Lang; slug: string }
                 </ul>
               </section>
             </div>
+            )}
 
             <p className="mt-10 text-sm text-stone">
               <a href={`mailto:${member.email}`} className="text-gold hover:text-ivory">
