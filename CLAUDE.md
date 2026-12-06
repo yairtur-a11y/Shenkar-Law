@@ -49,4 +49,6 @@ Owner: Adv. Yair Turgeman, a partner at the firm. He is not a developer.
 - Offered and not yet requested:
   - The header logo overlaps the nav at medium widths (~800px).
   - A static list of selected transactions instead of only the moving ticker.
-- Adv. Shay Amar has no photo yet (`photo: ""` in `team.ts`). When the owner sends one, add it to `public/images/team1` and link it.
+- Team photos are 900x1200 (3:4) with matching head framing. The originals and the crop script are in `assets/team-originals/` (not served). To add or replace a photo, put the original there, add its hair-top, chin and face-centre to `crop-photos.js`, and run `node assets/team-originals/crop-photos.js "<repo path>"`.
+- Oren's and Tomer's photos have a white background, while the rest are grey. New photos from the same photographer would fix this.
+- Dikla Levi (office manager, `dikla-levi`) is the last entry in `team.ts`. Her profile has no education or admission sections.
