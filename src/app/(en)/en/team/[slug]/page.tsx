@@ -8,8 +8,13 @@ export function generateStaticParams() {
   return TEAM_MEMBERS.map((m) => ({ slug: m.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const member = TEAM_MEMBERS.find((m) => m.slug === params.slug);
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const member = TEAM_MEMBERS.find((m) => m.slug === slug);
   if (!member) return {};
 
   return pageMetadata({
@@ -21,11 +26,12 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   });
 }
 
-export default function Page({ params }: { params: { slug: string } }) {
+export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
   return (
     <PageShell lang="en">
       <div className="pt-[72px]">
-        <ProfilePage lang="en" slug={params.slug} />
+        <ProfilePage lang="en" slug={slug} />
       </div>
     </PageShell>
   );

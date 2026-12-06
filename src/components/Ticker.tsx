@@ -13,6 +13,8 @@ export default function Ticker({ lang }: { lang: Lang }) {
 
   useEffect(() => {
     const query = window.matchMedia("(prefers-reduced-motion: reduce)");
+    // Runs once in the browser after the page loads; the server can't know this setting.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     if (query.matches) setPaused(true);
   }, []);
 
