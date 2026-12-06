@@ -48,7 +48,7 @@ export default function Footer({ lang }: { lang: Lang }) {
             <ul className="m-0 list-none space-y-3 p-0 text-sm leading-7 text-stone">
               <li>
                 <a href={phoneHref(SITE.phone)} dir="ltr" className="inline-block hover:text-ivory">
-                  {SITE.phone}
+                  {lang === "he" ? SITE.phoneLocal : SITE.phone}
                 </a>
               </li>
               <li>
@@ -74,12 +74,20 @@ export default function Footer({ lang }: { lang: Lang }) {
           <p className="m-0">
             © {year} {ui.firm.replace(/\.$/, "")}. {ui.rights}.
           </p>
-          <Link
-            href={localized("/accessibility", lang)}
-            className="tracking-[.12em] text-stone hover:text-ivory"
-          >
-            {ui.accessibility}
-          </Link>
+          <div className="flex flex-wrap gap-x-8 gap-y-3">
+            <Link
+              href={localized("/accessibility", lang)}
+              className="tracking-[.12em] text-stone hover:text-ivory"
+            >
+              {ui.accessibility}
+            </Link>
+            <Link
+              href={localized("/privacy", lang)}
+              className="tracking-[.12em] text-stone hover:text-ivory"
+            >
+              {ui.privacy}
+            </Link>
+          </div>
         </div>
 
         <p className="mt-6 text-xs text-muted">{ui.disclaimer}</p>

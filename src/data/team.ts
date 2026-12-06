@@ -76,11 +76,11 @@ export const TEAM_MEMBERS: TeamMember[] = [
     nameHe: "עו״ד יאיר תורגמן",
     nameEn: "Adv. Yair Turgeman",
     bioHe: [
-  "עו״ד יאיר תורגמן מלווה עסקאות רכישות ומיזוגים, השקעות הון סיכון ומיזמים בינלאומיים. בנוסף, יאיר מעניק ייעוץ שוטף לתאגידים במגוון ההיבטים המשפטיים של פעילותם, לרבות בהיבטי ממשל תאגידי, מימון ונושאים מסחריים אחרים.",
+  "עו״ד יאיר תורגמן מלווה עסקאות רכישות ומיזוגים, השקעות הון סיכון ועסקאות חוצות גבולות. בנוסף, יאיר מעניק ייעוץ שוטף לתאגידים במגוון ההיבטים המשפטיים של פעילותם, לרבות בהיבטי ממשל תאגידי, מימון ונושאים מסחריים אחרים.",
   "יאיר הצטרף למשרדנו לאחר מספר שנים שבהן עסק בליטיגציה אזרחית וייצג את המדינה וגופים מוסדיים מובילים במשק. יאיר הפך לשותף בשנת 2026.",
     ],
     bioEn: [
-  "Adv. Yair Turgeman specializes in mergers and acquisitions, venture capital financing, and international commercial ventures. He also provides ongoing counsel to domestic and foreign corporations, with particular expertise in corporate governance, financing and strategic commercial transactions.",
+  "Adv. Yair Turgeman specializes in mergers and acquisitions, venture capital financing, and cross-border transactions. He also provides ongoing counsel to domestic and foreign corporations, with particular expertise in corporate governance, financing and strategic commercial transactions.",
   "Prior to joining the firm, Yair spent several years handling complex civil litigation, while representing the State of Israel and prominent institutional entities. Yair was made partner in 2026.",
     ],
     educationHe: [
@@ -103,10 +103,10 @@ export const TEAM_MEMBERS: TeamMember[] = [
     nameHe: "עו״ד תומר לקס",
     nameEn: "Adv. Tomer Laks",
     bioHe: [
-      "עו״ד תומר לקס מתמחה במשפט מסחרי, דיני תאגידים, מיזוגים ורכישות ועסקאות בינלאומיות. תומר החל את דרכו המשפטית כמתמחה במשרדנו ושב למשרד כעורך דין עם הסמכתו.",
+      "עו״ד תומר לקס מתמחה במשפט מסחרי, דיני תאגידים, מיזוגים ורכישות ועסקאות חוצות גבולות. תומר החל את דרכו המשפטית כמתמחה במשרדנו ושב למשרד כעורך דין עם הסמכתו.",
     ],
     bioEn: [
-  "Adv. Tomer Laks specializes in corporate law, mergers and acquisitions, and international commercial transactions. Following his internship at the firm, Tomer returned to Shenkar & Co. as an associate upon his admission to the bar.",
+  "Adv. Tomer Laks specializes in corporate law, mergers and acquisitions, and cross-border transactions. Following his internship at the firm, Tomer returned to Shenkar & Co. as an associate upon his admission to the bar.",
     ],
     educationHe: [
       "תואר ראשון במשפטים (LL.B), אוניברסיטת תל אביב, 2020",
@@ -150,10 +150,10 @@ export const TEAM_MEMBERS: TeamMember[] = [
     nameHe: "עו״ד שי עמר",
     nameEn: "Adv. Shay Amar",
     bioHe: [
-      "עו״ד שי עמר מתמחה במשפט מסחרי, דיני תאגידים, מיזוגים ורכישות ועסקאות בינלאומיות. שי הצטרף למשרדנו לאחר התמחות במחלקת חדלות פירעון והבראת חברות באחד המשרדים הגדולים בארץ.",
+      "עו״ד שי עמר מתמחה במשפט מסחרי, דיני תאגידים, מיזוגים ורכישות ועסקאות חוצות גבולות. שי הצטרף למשרדנו לאחר התמחות במחלקת חדלות פירעון והבראת חברות באחד המשרדים הגדולים בארץ.",
     ],
     bioEn: [
-      "Adv. Shay Amar specializes in commercial and corporate law, mergers and acquisitions, and international transactions. Shay joined the firm following his internship in the Insolvency and Corporate Restructuring department of one of Israel’s leading law firms.",
+      "Adv. Shay Amar specializes in commercial and corporate law, mergers and acquisitions, and cross-border transactions. Shay joined the firm following his internship in the Insolvency and Corporate Restructuring department of one of Israel’s leading law firms.",
     ],
     educationHe: ["תואר ראשון במשפטים (LL.B), המסלול האקדמי המכללה למנהל, 2024"],
     educationEn: ["LL.B., The College of Management Academic Studies, 2024"],

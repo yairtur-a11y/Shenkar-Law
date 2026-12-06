@@ -7,7 +7,7 @@ export const metadata: Metadata = pageMetadata({
   lang: "en",
   path: "/about",
   title: "About",
-  description: "Shenkar & Co. is a premier boutique law firm advising on sophisticated corporate and international commercial matters, recognized annually by Dun’s 100.",
+  description: "Shenkar & Co. is a premier boutique law firm focused on mergers and acquisitions, venture capital and corporate law, recognized annually by Dun’s 100.",
 });
 
 export default function Page() {

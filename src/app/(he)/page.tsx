@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   lang: "he",
   path: "/",
-  description: "שנקר ושות׳ – משרד עורכי דין בוטיק המתמחה בדיני תאגידים, מיזוגים ורכישות, הייטק והון סיכון ועסקאות בינלאומיות.",
+  description: "שנקר ושות׳ – משרד עורכי דין בוטיק המתמחה במיזוגים ורכישות, הון סיכון ודיני תאגידים.",
 });
 
 export default function Page() {

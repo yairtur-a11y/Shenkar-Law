@@ -5,6 +5,9 @@ export const SITE = {
   email: "Office@ShenkarLaw.co.il",
   phone: "+972-3-7408000",
   fax: "+972-3-5474940",
+  // How the numbers are written on the Hebrew pages (links still dial the international form)
+  phoneLocal: "03-7408000",
+  faxLocal: "03-5474940",
   addressHe: "מגדל רוגובין תדהר, קומה 12, דרך מנחם בגין 11, רמת גן, 5268104",
   addressEn: "Rogovin Tidhar Tower, 11 Menachem Begin Rd. (12th floor), Ramat Gan 5268104",
 };
@@ -24,6 +27,7 @@ export const UI = {
       { label: "צור קשר", href: "/contact" },
     ],
     accessibility: "הצהרת נגישות",
+    privacy: "מדיניות פרטיות",
     rights: "כל הזכויות שמורות",
     disclaimer: "המידע באתר הוא כללי בלבד ואינו מהווה ייעוץ משפטי.",
     contactLabel: "יצירת קשר",
@@ -43,6 +47,7 @@ export const UI = {
       { label: "Contact", href: "/en/contact" },
     ],
     accessibility: "Accessibility Statement",
+    privacy: "Privacy Policy",
     rights: "All rights reserved",
     disclaimer: "The information on this site is general and does not constitute legal advice.",
     contactLabel: "Get in Touch",
@@ -93,8 +98,8 @@ export const PRACTICE_AREAS = {
       {
         num: "03",
         slug: "international-transactions",
-        name: "עסקאות בינלאומיות",
-        desc: "תחום העסקאות הבינלאומיות במשרדנו מתמקד בליווי לקוחות בפעילות חוצת-גבולות, הכוללת עסקאות מורכבות מול גורמים זרים, רגולציה בינלאומית, והשקעות בחו\"ל ובישראל. אנו מייצגים חברות, קרנות השקעה, יזמים ומשקיעים בעסקאות מסחריות בינלאומיות, חוזי שיתוף פעולה, הפצה, רכישות ומכירות בשוק הגלובלי, תוך עבודה שוטפת מול משרדי עורכי דין זרים וגורמים מוסדיים בינלאומיים. עבודתנו משלבת הבנה עסקית של שווקים שונים יחד עם ידע משפטי רחב בתחומי דיני חוזים, תאגידים ורגולציה בינלאומית.",
+        name: "עסקאות חוצות גבולות",
+        desc: "תחום העסקאות חוצות הגבולות במשרדנו מתמקד בליווי לקוחות בפעילותם מחוץ לישראל, לרבות עסקאות מורכבות מול גורמים זרים, רגולציה בינלאומית, והשקעות בחו\"ל ובישראל. אנו מייצגים חברות, קרנות השקעה, יזמים ומשקיעים בעסקאות מסחריות בינלאומיות, חוזי שיתוף פעולה, הפצה, רכישות ומכירות בשוק הגלובלי, תוך עבודה שוטפת מול משרדי עורכי דין זרים וגורמים מוסדיים בינלאומיים. עבודתנו משלבת הבנה עסקית של שווקים שונים יחד עם ידע משפטי רחב בתחומי דיני חוזים, תאגידים ורגולציה בינלאומית.",
       },
       {
         num: "04",
@@ -135,8 +140,8 @@ export const PRACTICE_AREAS = {
       {
         num: "03",
         slug: "international-transactions",
-        name: "International Transactions",
-        desc: "Our international transactions practice guides clients through cross-border operations, including complex transactions with foreign parties, international regulatory compliance, and strategic investments both abroad and in Israel. We represent domestic and foreign companies, investment funds, entrepreneurs and venture capitalists in international commercial transactions, cross-border joint ventures, international distribution arrangements, and acquisitions and sales in the global market. Collaborating frequently with leading foreign law firms and global financial institutions, our team seamlessly blends sharp market intelligence with a sophisticated understanding of international commercial law.",
+        name: "Cross-Border Transactions",
+        desc: "Our cross-border transactions practice guides clients through their operations outside Israel, including complex transactions with foreign parties, international regulatory compliance, and strategic investments both abroad and in Israel. We represent domestic and foreign companies, investment funds, entrepreneurs and venture capitalists in international commercial transactions, cross-border joint ventures, international distribution arrangements, and acquisitions and sales in the global market. Collaborating frequently with leading foreign law firms and global financial institutions, our team seamlessly blends sharp market intelligence with a sophisticated understanding of international commercial law.",
       },
       {
         num: "04",
@@ -165,7 +170,7 @@ export const ABOUT = {
     label: "אודות",
     title: "המשרד",
     body: [
-      "שנקר ושות׳ הוא משרד עורכי דין בוטיק מוביל, המתמחה בליווי עניינים תאגידיים ומסחריים בינלאומיים מורכבים. המשרד מעניק ללקוחותיו שירות ברמה המקצועית הגבוהה ביותר, המבוסס על מחויבות אישית, תובנה מקצועית חדה ויחסים ארוכי טווח הנשענים על תוצאות. אנו מייצגים לקוחות מובילים במשק, ובהם קרנות השקעה, חברות טכנולוגיה ומשקיעי הון סיכון, ועובדים באופן שוטף לצד משרדי עורכי הדין המובילים בישראל בעסקאות מורכבות בארץ ומחוצה לה. הניסיון העסקאי הרחב שלנו כולל מיזוגים ורכישות מקומיים ובינלאומיים, סבבי השקעה, מימון תאגידי, מיזמים משותפים ועוד.",
+      "שנקר ושות׳ הוא משרד עורכי דין בוטיק מוביל, המתמחה במיזוגים ורכישות, הון סיכון ודיני תאגידים. המשרד מעניק ללקוחותיו שירות ברמה המקצועית הגבוהה ביותר, המבוסס על מחויבות אישית, תובנה מקצועית חדה ויחסים ארוכי טווח הנשענים על תוצאות. אנו מייצגים לקוחות מובילים במשק, ובהם קרנות השקעה, חברות טכנולוגיה ומשקיעי הון סיכון, ועובדים באופן שוטף לצד משרדי עורכי הדין המובילים בישראל בעסקאות מורכבות בארץ ומחוצה לה. הניסיון העסקאי הרחב שלנו כולל מיזוגים ורכישות, סבבי השקעה, מימון תאגידי, עסקאות חוצות גבולות, מיזמים משותפים ועוד.",
       "שנקר ושות׳ מדורג מדי שנה בדירוג Dun’s 100 בין המשרדים המובילים בישראל בתחומי המיזוגים והרכישות, קרנות ההשקעה, הטכנולוגיה והמשפט המסחרי הבינלאומי, ומשלב את היכולות של משרד מהשורה הראשונה עם הזמינות והיחס האישי של משרד בוטיק.",
     ],
   },
@@ -173,7 +178,7 @@ export const ABOUT = {
     label: "About",
     title: "The Firm",
     body: [
-  "Shenkar & Co. is a premier boutique law firm specializing in navigating sophisticated corporate and international commercial matters. We provide our clients with the highest level of professional service, driven by personal commitment, sharp professional insight, and enduring relationships built on results. We represent a distinguished portfolio of market leaders, including investment funds, technology enterprises, and venture capital investors, and regularly work alongside Israel's leading law firms on sophisticated domestic and cross-border transactions. Our deep transactional experience spans complex domestic and international mergers and acquisitions, investment rounds, corporate financing, joint ventures, and more.",
+  "Shenkar & Co. is a premier boutique law firm focused on mergers and acquisitions, venture capital and corporate law. We provide our clients with the highest level of professional service, driven by personal commitment, sharp professional insight, and enduring relationships built on results. We represent a distinguished portfolio of market leaders, including investment funds, technology enterprises, and venture capital investors, and regularly work alongside Israel's leading law firms on sophisticated domestic and cross-border transactions. Our deep transactional experience spans complex domestic and cross-border mergers and acquisitions, investment rounds, corporate financing, joint ventures, and more.",
   "Recognized annually by Dun’s 100 among Israel’s leading practices in M&A, investment funds, technology and international commercial law, Shenkar & Co. combines the capabilities of a top-tier practice with the responsiveness and personal attention of a boutique firm.",
 ],
   },

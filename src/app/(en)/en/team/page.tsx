@@ -7,7 +7,7 @@ export const metadata: Metadata = pageMetadata({
   lang: "en",
   path: "/team",
   title: "Team",
-  description: "Meet the lawyers of Shenkar & Co. – experienced in mergers and acquisitions, venture capital, international transactions and ongoing commercial counsel.",
+  description: "Meet the lawyers of Shenkar & Co. – experienced in mergers and acquisitions, venture capital, cross-border transactions and ongoing commercial counsel.",
 });
 
 export default function Page() {

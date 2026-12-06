@@ -7,7 +7,7 @@ export const metadata: Metadata = pageMetadata({
   lang: "he",
   path: "/team",
   title: "צוות",
-  description: "צוות עורכי הדין של שנקר ושות׳ – ניסיון בעסקאות מיזוגים ורכישות, הון סיכון, עסקאות בינלאומיות וליווי מסחרי שוטף.",
+  description: "צוות עורכי הדין של שנקר ושות׳ – ניסיון בעסקאות מיזוגים ורכישות, הון סיכון, עסקאות חוצות גבולות וליווי מסחרי שוטף.",
 });
 
 export default function Page() {

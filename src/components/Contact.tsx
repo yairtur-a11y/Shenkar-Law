@@ -26,8 +26,8 @@ export default function Contact({ lang }: { lang: Lang }) {
   }[] =
     lang === "he"
       ? [
-          { k: "טלפון", v: SITE.phone, href: phoneHref(SITE.phone), ltr: true },
-          { k: "פקס", v: SITE.fax, ltr: true },
+          { k: "טלפון", v: SITE.phoneLocal, href: phoneHref(SITE.phone), ltr: true },
+          { k: "פקס", v: SITE.faxLocal, ltr: true },
           { k: "דוא״ל", v: SITE.email, href: mailHref(SITE.email) },
           {
             k: "כתובת",
