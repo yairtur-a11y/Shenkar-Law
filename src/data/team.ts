@@ -166,10 +166,10 @@ export const TEAM_MEMBERS: TeamMember[] = [
     email: "Office@ShenkarLaw.co.il",
     titleHe: "מנהלת המשרד",
     titleEn: "Office Manager",
-    nameHe: "דקלה לוי",
+    nameHe: "דיקלה לוי",
     nameEn: "Dikla Levi",
     bioHe: [
-      "דקלה לוי היא מנהלת המשרד, ואחראית על ניהולו השוטף ועל התיאום מול לקוחות המשרד.",
+      "דיקלה לוי היא מנהלת המשרד, ואחראית על ניהולו השוטף ועל התיאום מול לקוחות המשרד.",
     ],
     bioEn: [
       "Dikla Levi is the firm’s Office Manager, responsible for its day-to-day management and for coordination with the firm’s clients.",
