@@ -12,10 +12,12 @@ export const SITE_NAME: Record<Lang, string> = {
 
 const OG_IMAGE = {
   url: "/og-image.png",
-  width: 1448,
-  height: 1086,
+  width: 1200,
+  height: 1200,
   alt: "Shenkar & Co. Law Offices",
 };
+
+type OgImage = { url: string; width: number; height: number; alt: string };
 
 /** Shorten long copy to a search-result friendly length on a word boundary. */
 export function summarize(text: string, max = 160) {
@@ -34,12 +36,15 @@ export function pageMetadata({
   title,
   description,
   type = "website",
+  image = OG_IMAGE,
 }: {
   lang: Lang;
   path: string;
   title?: string;
   description: string;
   type?: "website" | "profile";
+  /** Link-preview image; defaults to the firm logo. Profile pages pass the person's photo. */
+  image?: OgImage;
 }): Metadata {
   const hePath = path === "/" ? "" : path;
   const heUrl = `${SITE_URL}${hePath || "/"}`;
@@ -64,7 +69,7 @@ export function pageMetadata({
       siteName: SITE_NAME[lang],
       title: fullTitle,
       description,
-      images: [OG_IMAGE],
+      images: [image],
       locale: lang === "he" ? "he_IL" : "en_US",
       alternateLocale: lang === "he" ? "en_US" : "he_IL",
     },
@@ -72,7 +77,7 @@ export function pageMetadata({
       card: "summary_large_image",
       title: fullTitle,
       description,
-      images: [OG_IMAGE.url],
+      images: [image.url],
     },
   };
 }

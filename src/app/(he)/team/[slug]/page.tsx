@@ -23,6 +23,9 @@ export async function generateMetadata({
     title: member.nameHe,
     description: summarize(member.bioHe[0]),
     type: "profile",
+    image: member.photo
+      ? { url: member.photo, width: 900, height: 1200, alt: member.nameHe }
+      : undefined,
   });
 }
 
