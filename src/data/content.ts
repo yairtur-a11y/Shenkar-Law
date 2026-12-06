@@ -64,9 +64,10 @@ export const HOME = {
     location: "Tel Aviv · Israel",
     introHeading: "Shenkar & Co. - Boutique Law Firm",
     introBody: [
-      "Shenkar & Co. is a leading boutique firm specializing in corporate law and international business law. The firm provides its clients with the highest level of professional service, marked by personal involvement, dedication and excellent client relationships.",
-      "The firm represents leading and major clients in the market, including investment funds, high-tech companies and venture capital investors, and works opposite Israel’s largest and most prominent law firms. The firm is ranked annually by Dun’s 100 as one of Israel’s prominent firms in the fields of mergers and acquisitions, investment funds, high-tech and international commercial law.",
-      "Shenkar & Co. has significant experience advising on a wide range of transactions in Israel and abroad, including M&A transactions, investment rounds, financing, joint ventures and other complex transactions.",
+      "Shenkar & Co. is a boutique law firm focused on mergers and acquisitions, venture capital and corporate law. We offer top-tier professional service together with the personal involvement, dedication and close client relationships of a boutique practice.",
+      "Our clients include prominent business groups, financial institutions, venture capital funds, institutional and private investors, and companies across a range of sectors, including technology, financial services, manufacturing and distribution.",
+      "Alongside our core M&A and venture capital practice, we advise on domestic and cross-border transactions, joint ventures and ongoing commercial matters, including complex arrangements involving multiple jurisdictions.",
+      "We bring legal expertise together with a practical understanding of our clients’ businesses and objectives. We work alongside our clients as trusted advisers, providing strategic, business-minded advice.",
     ],
   },
 } as const;
