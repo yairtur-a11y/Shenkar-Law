@@ -8,6 +8,9 @@ const nextConfig = {
         destination: "/en/practice-areas/commercial-ongoing-counsel",
         permanent: true,
       },
+      // Dikla's page was first published as "levi"; the correct spelling is "levy"
+      { source: "/team/dikla-levi", destination: "/team/dikla-levy", permanent: true },
+      { source: "/en/team/dikla-levi", destination: "/en/team/dikla-levy", permanent: true },
     ];
   },
   async headers() {
