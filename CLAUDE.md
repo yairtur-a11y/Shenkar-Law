@@ -15,9 +15,12 @@ Owner: Adv. Yair Turgeman, a partner at the firm. He is not a developer.
 - Do not add contact buttons or calls-to-action. The site is not used to bring in clients.
 - Do not add LinkedIn links.
 - Contact details shown on the site are the office's, not personal ones.
+- Hebrew pages show phone and fax as 03-… (`SITE.phoneLocal`/`faxLocal`); English pages show +972.
+- The Dun's 100 ranking was removed (December 2026) because it is not current. Don't add it back unless he asks.
+- The practice area is called "עסקאות חוצות גבולות" / "Cross-Border Transactions". Its URL slug stays `international-transactions` so old links keep working.
 
 ## Tech
-- Next.js 14 App Router, TypeScript, Tailwind.
+- Next.js 16 App Router, React 19, TypeScript, Tailwind. Upgraded from 14 in December 2026. Dynamic pages read `params` as a Promise. Linting uses ESLint 9 (`eslint.config.mjs`, `npm run lint`).
 - Two languages, each with its own root layout:
   - `src/app/(he)`: Hebrew, RTL, at `/`.
   - `src/app/(en)/en`: English, LTR, at `/en`.
@@ -38,9 +41,12 @@ Owner: Adv. Yair Turgeman, a partner at the firm. He is not a developer.
 - Google Search Console is verified for both the domain property and the www property. The sitemap was submitted.
 
 ## Open items
-- **English home intro draft** in `src/data/content.ts` (if it is still uncommitted). It rewrites the intro to lead with M&A and venture capital. It is waiting for his approval before upload.
-- Possibly align the Hebrew intro and About text ("משפט עסקי בינלאומי") with the M&A/VC focus. This has been offered but not yet requested.
-- **Deferred** until he has budget:
-  - Upgrade Next.js. Version 14 is end-of-life, and `npm audit` reports vulnerabilities.
-  - Add a privacy policy page in Hebrew and English.
+- Done in December 2026:
+  - The home intro and the About page (Hebrew and English) were rewritten to lead with M&A and VC.
+  - The bios and Google descriptions were aligned.
+  - A privacy policy page was added (`/privacy`, `PrivacyPage.tsx`). Claude drafted it, and he approved uploading it without asking for changes.
+  - The Next.js upgrade was done.
+- Offered and not yet requested:
+  - The header logo overlaps the nav at medium widths (~800px).
+  - A static list of selected transactions instead of only the moving ticker.
 - Adv. Shay Amar has no photo yet (`photo: ""` in `team.ts`). When the owner sends one, add it to `public/images/team1` and link it.
