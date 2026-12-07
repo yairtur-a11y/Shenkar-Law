@@ -60,20 +60,20 @@ export const HOME = {
     location: "תל אביב · ישראל",
     introHeading: "שנקר ושות׳ - משרד עו״ד בוטיק",
     introBody: [
-      "שנקר ושות׳ הוא משרד עורכי דין בוטיק המתמחה במיזוגים ורכישות, הון סיכון ודיני תאגידים. כמשרד בוטיק, אנו מעניקים ללקוחותינו שירות משפטי ברמה הגבוהה ביותר, לצד מעורבות אישית של השותפים בכל עסקה.",
-      "בין לקוחותינו נמנים קבוצות עסקיות מובילות, מוסדות פיננסיים, קרנות הון סיכון, משקיעים מוסדיים ופרטיים, וחברות ממגוון ענפים, ובהם טכנולוגיה, שירותים פיננסיים, תעשייה והפצה.",
-      "לצד פעילות הליבה שלנו בתחומי המיזוגים והרכישות וההון סיכון, אנו מלווים עסקאות בארץ ועסקאות חוצות גבולות, מיזמים משותפים ועניינים מסחריים שוטפים, לרבות הסדרים מורכבים המערבים טיפול משפטי במדינות שונות.",
-      "אנו משלבים מומחיות משפטית עם הבנה מעשית של העסקים והיעדים של לקוחותינו. אנו פועלים לצד לקוחותינו כיועצים ושותפים לדרך ומעניקים ייעוץ אסטרטגי מנקודת מבט עסקית.",
+      "משרד שנקר ושות׳ מתמחה במיזוגים ורכישות, הייטק והון סיכון, עסקאות מסחריות בינלאומיות ודיני תאגידים. כמשרד בוטיק, אנו מעניקים ללקוחותינו שירות ברמה המקצועית הגבוהה ביותר מבלי להתפשר על ליווי אישי, מסירות וקשר קרוב.",
+      "בין לקוחותינו נמנים קבוצות עסקיות מובילות, מוסדות פיננסיים, קרנות הון סיכון, משקיעים מוסדיים ופרטיים, שגרירויות, וחברות ממגוון ענפים כגון טכנולוגיה, שירותים פיננסיים, פרסום, תעשייה והפצה.",
+      "לצד התמחותנו במיזוגים ורכישות ובהון סיכון, אנו מלווים את לקוחותינו במגוון רחב של עסקאות מסחריות בארץ ובחו״ל, בהקמת מיזמים משותפים ובפעילות עסקית שוטפת, לרבות התקשרויות מורכבות בעלות היבטים משפטיים בינלאומיים.",
+      "גישתנו משלבת מומחיות משפטית עם הבנה מעמיקה של פעילותם העסקית של לקוחותינו, צורכיהם ויעדיהם. אנו פועלים לצדם כשותפים לדרך, ומעניקים ייעוץ אסטרטגי מתוך ראייה עסקית רחבה.",
     ],
   },
   en: {
     location: "Tel Aviv · Israel",
     introHeading: "Shenkar & Co. - Boutique Law Firm",
     introBody: [
-      "Shenkar & Co. is a boutique law firm focused on mergers and acquisitions, venture capital and corporate law. We offer top-tier professional service together with the personal involvement, dedication and close client relationships of a boutique practice.",
-      "Our clients include prominent business groups, financial institutions, venture capital funds, institutional and private investors, and companies across a range of sectors, including technology, financial services, manufacturing and distribution.",
-      "Alongside our core M&A and venture capital practice, we advise on domestic and cross-border transactions, joint ventures and ongoing commercial matters, including complex arrangements involving multiple jurisdictions.",
-      "We bring legal expertise together with a practical understanding of our clients’ businesses and objectives. We work alongside our clients as trusted advisers, providing strategic, business-minded advice.",
+      "Shenkar & Co. is a boutique law firm focused on mergers and acquisitions, venture capital and high-tech, cross-border commercial law and corporate law. We combine top-tier professional service with the personal involvement, dedication and close client relationships of a boutique practice.",
+      "Our clients include prominent business groups, financial institutions, venture capital funds, institutional and private investors, embassies, and companies across a range of sectors, including technology, financial services, advertising, manufacturing and distribution.",
+      "Alongside our core M&A and venture capital practice, we advise on domestic and cross-border transactions, joint ventures and ongoing commercial matters, including complex commercial arrangements involving multiple jurisdictions.",
+      "Our approach combines legal expertise with commercial insight and a practical understanding of our clients’ businesses and objectives, and we work alongside our clients as trusted business partners, providing strategic and commercially focused advice.",
     ],
   },
 } as const;
@@ -98,8 +98,8 @@ export const PRACTICE_AREAS = {
       {
         num: "03",
         slug: "international-transactions",
-        name: "עסקאות חוצות גבולות",
-        desc: "תחום העסקאות חוצות הגבולות במשרדנו מתמקד בליווי לקוחות בפעילותם מחוץ לישראל, לרבות עסקאות מורכבות מול גורמים זרים, רגולציה בינלאומית, והשקעות בחו\"ל ובישראל. אנו מייצגים חברות, קרנות השקעה, יזמים ומשקיעים בעסקאות מסחריות בינלאומיות, חוזי שיתוף פעולה, הפצה, רכישות ומכירות בשוק הגלובלי, תוך עבודה שוטפת מול משרדי עורכי דין זרים וגורמים מוסדיים בינלאומיים. עבודתנו משלבת הבנה עסקית של שווקים שונים יחד עם ידע משפטי רחב בתחומי דיני חוזים, תאגידים ורגולציה בינלאומית.",
+        name: "מסחרי בינלאומי",
+        desc: "התחום המסחרי הבינלאומי במשרדנו מתמקד בליווי לקוחות בפעילותם מחוץ לישראל, לרבות עסקאות מורכבות מול גורמים זרים, רגולציה בינלאומית, והשקעות בחו\"ל ובישראל. אנו מייצגים חברות, קרנות השקעה, יזמים ומשקיעים בעסקאות מסחריות בינלאומיות, חוזי שיתוף פעולה, הפצה, רכישות ומכירות בשוק הגלובלי, תוך עבודה שוטפת מול משרדי עורכי דין זרים וגורמים מוסדיים בינלאומיים. עבודתנו משלבת הבנה עסקית של שווקים שונים יחד עם ידע משפטי רחב בתחומי דיני חוזים, תאגידים ורגולציה בינלאומית.",
       },
       {
         num: "04",
@@ -170,7 +170,7 @@ export const ABOUT = {
     label: "אודות",
     title: "המשרד",
     body: [
-      "שנקר ושות׳ הוא משרד עורכי דין בוטיק מוביל, המתמחה במיזוגים ורכישות, הון סיכון ודיני תאגידים. המשרד מעניק ללקוחותיו שירות ברמה המקצועית הגבוהה ביותר, המבוסס על מחויבות אישית, תובנה מקצועית חדה ויחסים ארוכי טווח הנשענים על תוצאות. אנו מייצגים לקוחות מובילים במשק, ובהם קרנות השקעה, חברות טכנולוגיה ומשקיעי הון סיכון, ועובדים באופן שוטף לצד משרדי עורכי הדין המובילים בישראל בעסקאות מורכבות בארץ ומחוצה לה. הניסיון העסקאי הרחב שלנו כולל מיזוגים ורכישות, סבבי השקעה, מימון תאגידי, עסקאות חוצות גבולות, מיזמים משותפים ועוד.",
+      "שנקר ושות׳ הוא משרד עורכי דין בוטיק מוביל, המתמחה במיזוגים ורכישות, הון סיכון ודיני תאגידים. המשרד מעניק ללקוחותיו שירות ברמה המקצועית הגבוהה ביותר, המבוסס על מחויבות אישית, תובנה מקצועית חדה ויחסים ארוכי טווח הנשענים על תוצאות. אנו מייצגים לקוחות מובילים במשק, ובהם קרנות השקעה, חברות טכנולוגיה ומשקיעי הון סיכון, ועובדים באופן שוטף לצד משרדי עורכי הדין המובילים בישראל בעסקאות מורכבות בארץ ומחוצה לה. הניסיון העסקאי הרחב שלנו כולל מיזוגים ורכישות, סבבי השקעה, מימון תאגידי, עסקאות מסחריות בינלאומיות, מיזמים משותפים ועוד.",
       "שנקר ושות׳ משלב את היכולות של משרד מהשורה הראשונה עם הזמינות והיחס האישי של משרד בוטיק.",
     ],
   },

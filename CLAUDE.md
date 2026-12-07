@@ -17,7 +17,7 @@ Owner: Adv. Yair Turgeman, a partner at the firm. He is not a developer.
 - Contact details shown on the site are the office's, not personal ones.
 - Hebrew pages show phone and fax as 03-… (`SITE.phoneLocal`/`faxLocal`); English pages show +972.
 - The Dun's 100 ranking was removed (December 2026) because it is not current. Don't add it back unless he asks.
-- The practice area is called "עסקאות חוצות גבולות" / "Cross-Border Transactions". Its URL slug stays `international-transactions` so old links keep working.
+- The practice area is called "מסחרי בינלאומי" / "Cross-Border Transactions". In Hebrew never write "חוצות גבולות"; he dislikes it. Use "מסחרי בינלאומי" / "עסקאות מסחריות בינלאומיות" (international commercial, not international law). Its URL slug stays `international-transactions` so old links keep working.
 
 ## Tech
 - Next.js 16 App Router, React 19, TypeScript, Tailwind. Upgraded from 14 in December 2026. Dynamic pages read `params` as a Promise. Linting uses ESLint 9 (`eslint.config.mjs`, `npm run lint`).
