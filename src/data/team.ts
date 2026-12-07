@@ -45,7 +45,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
       "לשכת עורכי הדין של מדינת ניו יורק, 2000",
     ],
     admissionEn: ["Israel Bar Association, 1996", "New York State Bar, 2000"],
-    photo: "/images/team1/oren.jpg",
+    photo: "/images/team1/oren-2026.jpg",
   },
   {
     slug: "sarah-david",

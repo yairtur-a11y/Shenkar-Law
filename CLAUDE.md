@@ -50,5 +50,5 @@ Owner: Adv. Yair Turgeman, a partner at the firm. He is not a developer.
   - The header logo overlaps the nav at medium widths (~800px).
   - A static list of selected transactions instead of only the moving ticker.
 - Team photos are 900x1200 (3:4) with matching head framing. The originals and the crop script are in `assets/team-originals/` (not served). To add or replace a photo, put the original there, add its hair-top, chin and face-centre to `crop-photos.js`, and run `node assets/team-originals/crop-photos.js "<repo path>"`.
-- Oren's and Tomer's photos have a white background, while the rest are grey. New photos from the same photographer would fix this.
+- Tomer's photo has a white background, while the rest are grey. Oren got a new grey photo in December 2026 (`oren-2026.jpg`; a new file name so cached copies of the old one are not served).
 - Dikla Levy (office manager, `dikla-levy`; the old `dikla-levi` URL redirects) is the last entry in `team.ts`. Her profile has no education or admission sections.
